@@ -755,4 +755,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1114-print-in-order](https://github.com/m-s-sat/leetcode-solutions/tree/master/1114-print-in-order) |
+| [1195-fizz-buzz-multithreaded](https://github.com/m-s-sat/leetcode-solutions/tree/master/1195-fizz-buzz-multithreaded) |
 <!---LeetCode Topics End-->
