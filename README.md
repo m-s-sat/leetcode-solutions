@@ -755,6 +755,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1114-print-in-order](https://github.com/m-s-sat/leetcode-solutions/tree/master/1114-print-in-order) |
+| [1115-print-foobar-alternately](https://github.com/m-s-sat/leetcode-solutions/tree/master/1115-print-foobar-alternately) |
 | [1195-fizz-buzz-multithreaded](https://github.com/m-s-sat/leetcode-solutions/tree/master/1195-fizz-buzz-multithreaded) |
 | [1226-the-dining-philosophers](https://github.com/m-s-sat/leetcode-solutions/tree/master/1226-the-dining-philosophers) |
 <!---LeetCode Topics End-->
